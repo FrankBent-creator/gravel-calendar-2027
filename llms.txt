@@ -20,3 +20,11 @@ Main page: https://ridgelinegravel.com/
 
 - Calendar page: https://ridgelinegravel.com/
 - Sitemap: https://ridgelinegravel.com/sitemap.xml
+
+## Race pages
+
+Short pages for individual races, each with date, distances, registration and organizer links, and any conflicts between sources:
+
+- Takelma Gravel Grinder 2027: https://ridgelinegravel.com/races/takelma-gravel-grinder/
+- Cascade Gravel 2027: https://ridgelinegravel.com/races/cascade-gravel/
+- Lost and Found Gravel Festival 2027: https://ridgelinegravel.com/races/lost-and-found-gravel-festival/
